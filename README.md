@@ -60,72 +60,31 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 
 ### Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Python-202A35?style=flat-square&logo=python&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/Java-202A35?style=flat-square&logo=openjdk&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/C-202A35?style=flat-square&logo=c&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/C++-202A35?style=flat-square&logo=cplusplus&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/JavaScript-202A35?style=flat-square&logo=javascript&logoColor=6CB6FF"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=light" height="64" alt="Programming Languages"/>
 
 ### Frontend Development
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-202A35?style=flat-square&logo=html5&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/CSS3-202A35?style=flat-square&logo=css3&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/Bootstrap-202A35?style=flat-square&logo=bootstrap&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/jQuery-202A35?style=flat-square&logo=jquery&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/Figma-202A35?style=flat-square&logo=figma&logoColor=6CB6FF"/>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery,figma&theme=light" height="64" alt="Frontend Development"/>
 
 ### Backend Development
 
-<p>
-  <img src="https://img.shields.io/badge/Flask-202A35?style=flat-square&logo=flask&logoColor=DCEAF5"/>
-  <img src="https://img.shields.io/badge/FastAPI-202A35?style=flat-square&logo=fastapi&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/Node.js-202A35?style=flat-square&logo=nodedotjs&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/.NET-202A35?style=flat-square&logo=dotnet&logoColor=6CB6FF"/>
-</p>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,dotnet&theme=light" height="64" alt="Backend Development"/>
 
 ### Databases
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-202A35?style=flat-square&logo=mysql&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-202A35?style=flat-square&logo=postgresql&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/MongoDB-202A35?style=flat-square&logo=mongodb&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/Firebase-202A35?style=flat-square&logo=firebase&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/Supabase-202A35?style=flat-square&logo=supabase&logoColor=6CB6FF"/>
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase&theme=light" height="64" alt="Databases"/>
 
 ### AI / Machine Learning / Data Science
 
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-202A35?style=flat-square&logo=tensorflow&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/PyTorch-202A35?style=flat-square&logo=pytorch&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-202A35?style=flat-square&logo=scikitlearn&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/OpenCV-202A35?style=flat-square&logo=opencv&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/Pandas-202A35?style=flat-square&logo=pandas&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/NumPy-202A35?style=flat-square&logo=numpy&logoColor=A9B7C6"/>
-</p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,pandas,numpy&theme=light" height="64" alt="AI, Machine Learning and Data Science"/>
 
 ### Tools & Platforms
 
-<p>
-  <img src="https://img.shields.io/badge/Git-202A35?style=flat-square&logo=git&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/GitHub-202A35?style=flat-square&logo=github&logoColor=DCEAF5"/>
-  <img src="https://img.shields.io/badge/Docker-202A35?style=flat-square&logo=docker&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/AWS-202A35?style=flat-square&logo=amazonwebservices&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/VS_Code-202A35?style=flat-square&logo=visualstudiocode&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/Visual_Studio-202A35?style=flat-square&logo=visualstudio&logoColor=A9B7C6"/>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vscode,visualstudio&theme=light" height="64" alt="Tools and Platforms"/>
 
 ### Additional Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-202A35?style=flat-square&logo=powerbi&logoColor=6CB6FF"/>
-  <img src="https://img.shields.io/badge/SSMS-202A35?style=flat-square&logo=microsoftsqlserver&logoColor=A9B7C6"/>
-  <img src="https://img.shields.io/badge/Jupyter-202A35?style=flat-square&logo=jupyter&logoColor=6CB6FF"/>
-</p>
+**Additional Tools:** Power BI, SQL Server Management Studio, Jupyter Notebook.
 
 ---
 
@@ -172,15 +131,15 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 <div align="center">
 
 <a href="https://linkedin.com/in/harsh-bhoi">
-  <img src="assets/port-linkedin.svg" height="40" alt="LinkedIn"/>
+  <img src="assets/port-linkedin.svg" height="52" alt="LinkedIn"/>
 </a>
 &nbsp;&nbsp;
 <a href="mailto:harshbhoi03@gmail.com">
-  <img src="assets/port-email.svg" height="40" alt="Email"/>
+  <img src="assets/port-email.svg" height="52" alt="Email"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/Harshb17">
-  <img src="assets/port-github.svg" height="40" alt="GitHub"/>
+  <img src="assets/port-github.svg" height="52" alt="GitHub"/>
 </a>
 
 <br/><br/>

@@ -15,7 +15,7 @@
   <path d="M22 34V40 M26 34V40 M30 34V40"/>
 </g>
 <rect x="18" y="18" width="16" height="16" rx="2" fill="none" stroke="#DCEAF5" stroke-width="1.6"/>
-<text x="56" y="33" font-size="24" font-weight="bold" letter-spacing="2" fill="#202A35">B.TECH · COMPUTER ENGINEERING</text>
+<text x="56" y="33" font-size="24" font-weight="bold" letter-spacing="2" fill="#202A35" stroke="#202A35" stroke-width="1.5" paint-order="stroke fill">B.TECH · COMPUTER ENGINEERING</text>
 <path d="M560 26H574" stroke="#657786" stroke-width="1.5"/>
 <circle cx="582" cy="26" r="7.5" fill="none" stroke="#4C9BE8" stroke-width="1" opacity=".35"/>
 <circle cx="582" cy="26" r="4" fill="#4C9BE8"/>
