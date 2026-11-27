@@ -3,6 +3,8 @@
 
 Reads real stats for the GitHub user:
   - contributions in the trailing 12 months (GraphQL contributionsCollection)
+  - private contributions within that period (restrictedContributionsCount,
+    populated when the token belongs to the account owner)
   - public repos (REST)
   - current streak (computed from the contribution calendar)
 
@@ -12,7 +14,9 @@ Renders two self-contained animated SVGs:
 
 Environment:
   GITHUB_USER   login to read (default: harshb17)
-  GITHUB_TOKEN  token for GraphQL (required unless SELFTEST=1)
+  GITHUB_TOKEN  token for the API. When this is the account owner's PAT
+                (repo scope), private contributions are included in the
+                totals. The repo-scoped Actions token sees public only.
   OUT_DIR       output directory (default: dist)
   SELFTEST      set to 1 to render with sample data, no network calls
 """
@@ -46,18 +50,19 @@ def fetch_json(url, payload=None, token=None):
 
 
 def collect_stats():
-    """Return (commits_12m, public_repos, streak_days, timestamp)."""
+    """Return (commits_12m, private_12m, public_repos, streak_days, timestamp)."""
     now = datetime.datetime.now(datetime.timezone.utc)
     ts = now.strftime("%Y-%m-%d %H:%M")
 
     if SELFTEST:
-        return 268, 12, 7, ts
+        return 268, 32, 12, 7, ts
 
     repos = fetch_json(f"{API}/users/{USER}")["public_repos"]
 
     query = (
         "query($u:String!,$f:DateTime!,$t:DateTime!){"
         "user(login:$u){contributionsCollection(from:$f,to:$t){"
+        "restrictedContributionsCount "
         "contributionCalendar{totalContributions weeks{contributionDays{"
         "date contributionCount}}}}}}"
     )
@@ -70,7 +75,9 @@ def collect_stats():
         },
         token=TOKEN,
     )
-    cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    coll = data["data"]["user"]["contributionsCollection"]
+    private = coll["restrictedContributionsCount"]
+    cal = coll["contributionCalendar"]
     commits = cal["totalContributions"]
 
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
@@ -82,7 +89,7 @@ def collect_stats():
         streak += 1
         i -= 1
 
-    return commits, repos, streak, ts
+    return commits, private, repos, streak, ts
 
 
 PALETTES = {
@@ -170,12 +177,12 @@ TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font
 <text class="lg" style="animation-delay:1s" x="30" y="160" font-size="13" fill="__CMD__">&gt; LOADING AI_MODULE <tspan fill="__DOT__">...................</tspan> <tspan fill="__OK__">OK</tspan></text>
 <text class="lg" style="animation-delay:1.4s" x="30" y="186" font-size="13" fill="__CMD__">&gt; CALIBRATING DATA_FLOW <tspan fill="__DOT__">...............</tspan> <tspan fill="__OK__">OK</tspan></text>
 <text class="lg" style="animation-delay:1.8s" x="30" y="212" font-size="13" fill="__CMD__">&gt; SYNCING GITHUB TELEMETRY <tspan fill="__DOT__">...........</tspan> <tspan fill="__OK__">OK</tspan></text>
-<text class="lg" style="animation-delay:2.4s" x="30" y="238" font-size="13" fill="__CMD__">&gt; COMMITS_12M: <tspan fill="__NUM__" font-weight="bold">__COMMITS__</tspan>  REPOS: <tspan fill="__NUM__" font-weight="bold">__REPOS__</tspan>  STREAK: <tspan fill="__NUM__" font-weight="bold">__STREAK__D</tspan></text>
+<text class="lg" style="animation-delay:2.4s" x="30" y="238" font-size="13" fill="__CMD__">&gt; COMMITS: <tspan fill="__NUM__" font-weight="bold">__COMMITS__</tspan>  PRIVATE: <tspan fill="__NUM__" font-weight="bold">__PRIVATE__</tspan>  REPOS: <tspan fill="__NUM__" font-weight="bold">__REPOS__</tspan>  STREAK: <tspan fill="__NUM__" font-weight="bold">__STREAK__D</tspan></text>
 <text class="lg" style="animation-delay:3s" x="30" y="264" font-size="13" font-weight="bold" fill="__OK__">&gt; ALL SYSTEMS OPERATIONAL</text>
 <rect class="cur" x="232" y="252" width="9" height="15" fill="__OK__"/>
 
 <rect x="490" y="76" width="360" height="70" rx="8" fill="__MODBG__" stroke="__MODST__" stroke-opacity=".5"/>
-<text x="506" y="98" font-size="11" letter-spacing="1" fill="__LBL__">COMMITS / LAST 12 MONTHS</text>
+<text x="506" y="98" font-size="11" letter-spacing="1" fill="__LBL__">COMMITS / 12M · PUBLIC + PRIVATE</text>
 <text x="834" y="104" text-anchor="end" font-size="26" font-weight="bold" fill="__NUM__">__COMMITS__</text>
 <rect x="506" y="124" width="328" height="8" rx="4" fill="__TRACK__"/>
 <rect class="gbar" style="animation-delay:2.6s;transform-origin:506px 124px" x="506" y="124" width="__G1__" height="8" rx="4" fill="__ACC__"/>
@@ -200,7 +207,7 @@ TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font
 """
 
 
-def render(palette, commits, repos, streak, ts):
+def render(palette, commits, private, repos, streak, ts):
     g1 = int(round(min(commits / 500.0, 1.0) * 328))
     g2 = int(round(min(repos / 30.0, 1.0) * 328))
     g3 = int(round(min(streak / 60.0, 1.0) * 328))
@@ -208,6 +215,7 @@ def render(palette, commits, repos, streak, ts):
     tokens.update(
         {
             "__COMMITS__": str(commits),
+            "__PRIVATE__": str(private),
             "__REPOS__": str(repos),
             "__STREAK__": str(streak),
             "__TS__": ts,
@@ -223,14 +231,14 @@ def render(palette, commits, repos, streak, ts):
 
 
 def main():
-    commits, repos, streak, ts = collect_stats()
+    commits, private, repos, streak, ts = collect_stats()
     os.makedirs(OUT_DIR, exist_ok=True)
     for name, palette in PALETTES.items():
         path = os.path.join(OUT_DIR, f"core-diagnostics-{name}.svg")
         with open(path, "w", encoding="utf-8") as fh:
-            fh.write(render(palette, commits, repos, streak, ts))
+            fh.write(render(palette, commits, private, repos, streak, ts))
         print(f"wrote {path}")
-    print(f"stats: commits_12m={commits} repos={repos} streak={streak}d")
+    print(f"stats: commits_12m={commits} private={private} repos={repos} streak={streak}d")
 
 
 if __name__ == "__main__":

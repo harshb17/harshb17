@@ -23,6 +23,7 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.ACTIVITY_TOKEN || secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#4C9BE8&color_dots=#DCE3EA,#A9B7C6,#4C9BE8,#367DBB,#2463A5
             dist/github-contribution-grid-snake-dark.svg?color_snake=#4C9BE8&color_dots=#202A35,#657786,#4C9BE8,#6CB6FF,#A9D9FF
@@ -31,7 +32,7 @@ jobs:
         continue-on-error: true
         run: python .github/scripts/generate_diagnostics.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.ACTIVITY_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
 
       - name: Push SVGs to the output branch
