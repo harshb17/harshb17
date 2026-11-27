@@ -122,6 +122,18 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 
 <img width="95%" src="https://streak-stats.demolab.com?user=Harshb17&hide_border=true&background=0D1117&ring=4C9BE8&fire=6CB6FF&currStreakLabel=6CB6FF&sideLabels=A9B7C6&currStreakNum=DCEAF5&sideNums=DCEAF5&dates=657786" alt="GitHub Streak"/>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshb17/harshb17/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshb17/harshb17/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/harshb17/harshb17/output/github-contribution-grid-snake.svg" width="95%" alt="Activity snake animation"/>
+</picture>
+
+<br/>
+
+<sub>ACTIVITY PLAYBACK · THE SNAKE CONSUMES A YEAR OF COMMITS · REGENERATED DAILY</sub>
+
 </div>
 
 ---
