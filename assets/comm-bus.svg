@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 40" font-family="monospace">
+<path d="M0 20H170 M290 20H460" stroke="#657786" stroke-width="1.5"/>
+<circle cx="10" cy="20" r="6.5" fill="none" stroke="#4C9BE8" stroke-width="1" opacity=".3"/>
+<circle cx="10" cy="20" r="3.5" fill="#4C9BE8"/>
+<circle cx="450" cy="20" r="6.5" fill="none" stroke="#4C9BE8" stroke-width="1" opacity=".3"/>
+<circle cx="450" cy="20" r="3.5" fill="#4C9BE8"/>
+<rect x="170" y="8" width="120" height="24" rx="4" fill="#202A35" stroke="#4C9BE8" stroke-width="1.5"/>
+<text x="230" y="24" text-anchor="middle" font-size="11" letter-spacing="2" fill="#DCEAF5">COMM · BUS</text>
+</svg>

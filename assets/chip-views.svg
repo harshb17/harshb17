@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 52" font-family="monospace">
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#DCE3EA"/>
+    <stop offset=".5" stop-color="#A9B7C6"/>
+    <stop offset="1" stop-color="#E7EDF3"/>
+  </linearGradient>
+</defs>
+<rect width="288" height="52" rx="8" fill="url(#metal)" stroke="#657786" stroke-width="1.5"/>
+<rect x="8" y="8" width="36" height="36" rx="6" fill="#202A35"/>
+<polyline points="14,26 19,26 22,19 26,33 29,26 34,26 40,26"
+          fill="none" stroke="#4C9BE8" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="33" font-size="24" font-weight="bold" letter-spacing="2" fill="#202A35">PROFILE VIEWS</text>
+</svg>

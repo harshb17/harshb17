@@ -1,17 +1,16 @@
-
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/titanium-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/titanium-header-light.svg">
-  <img src="assets/titanium-header-light.svg" width="100%" alt="Harsh Bhoi - Titanium Engineering"/>
+  <img src="assets/titanium-header-light.svg" alt="Harsh Bhoi - Titanium Engineering" width="100%">
 </picture>
 
-<br>
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=900&color=4C9BE8&center=true&vCenter=true&width=850&lines=Computer+Engineering+Graduate;Exploring+Artificial+Intelligence+%26+Data+Science;Building+Intelligent+Software+Solutions;Learning+%7C+Building+%7C+Innovating" alt="Typing SVG"/>
 
-<br><br>
+<br/><br/>
 
 <a href="https://linkedin.com/in/harsh-bhoi">LinkedIn</a>
 &nbsp; · &nbsp;
@@ -19,11 +18,14 @@
 &nbsp; · &nbsp;
 <a href="https://github.com/Harshb17">GitHub</a>
 
-<br><br>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Harshb17&style=flat-square&color=657786&label=PROFILE+VIEWS"/>
+<img src="assets/chip-views.svg" height="24" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Harshb17&style=flat-square&color=4C9BE8&label=" height="24" alt="Profile view count"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/Harshb17?style=flat-square&color=4C9BE8&label=FOLLOWERS"/>
+<img src="assets/chip-btech.svg" height="24" alt="B.Tech in Computer Engineering"/>
+&nbsp;
+<img src="assets/chip-minor.svg" height="24" alt="Minor in Data Science"/>
 
 </div>
 
@@ -44,45 +46,92 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 
 ---
 
-## 02 / TECHNOLOGY STACK
+## 02 / EDUCATION
 
-### Programming Languages
+**Bachelor of Technology — Computer Engineering**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=light" alt="Programming Languages"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery,figma&theme=light" alt="Frontend Technologies"/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,dotnet&theme=light" alt="Backend Technologies"/>
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase&theme=light" alt="Databases"/>
-
-### AI / Machine Learning / Data Science
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,pandas,numpy&theme=light" alt="AI and Data Science"/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vscode,visualstudio&theme=light" alt="Tools and Platforms"/>
-
-**Additional Tools:** Power BI, SQL Server Management Studio, Jupyter Notebook.
+- Minor: Data Science
+- CGPA: 7.45 / 10
+- Location: India
 
 ---
 
-## 03 / FEATURED PROJECTS
+## 03 / TECHNICAL ARSENAL
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Programming Languages
 
-### 🌾 AgrowAssist
+<p>
+  <img src="https://img.shields.io/badge/Python-202A35?style=flat-square&logo=python&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/Java-202A35?style=flat-square&logo=openjdk&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/C-202A35?style=flat-square&logo=c&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/C++-202A35?style=flat-square&logo=cplusplus&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/JavaScript-202A35?style=flat-square&logo=javascript&logoColor=6CB6FF"/>
+</p>
 
-**Smart Agricultural Assistance System**
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-202A35?style=flat-square&logo=html5&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/CSS3-202A35?style=flat-square&logo=css3&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/Bootstrap-202A35?style=flat-square&logo=bootstrap&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/jQuery-202A35?style=flat-square&logo=jquery&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/Figma-202A35?style=flat-square&logo=figma&logoColor=6CB6FF"/>
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://img.shields.io/badge/Flask-202A35?style=flat-square&logo=flask&logoColor=DCEAF5"/>
+  <img src="https://img.shields.io/badge/FastAPI-202A35?style=flat-square&logo=fastapi&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/Node.js-202A35?style=flat-square&logo=nodedotjs&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/.NET-202A35?style=flat-square&logo=dotnet&logoColor=6CB6FF"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-202A35?style=flat-square&logo=mysql&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-202A35?style=flat-square&logo=postgresql&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/MongoDB-202A35?style=flat-square&logo=mongodb&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/Firebase-202A35?style=flat-square&logo=firebase&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/Supabase-202A35?style=flat-square&logo=supabase&logoColor=6CB6FF"/>
+</p>
+
+### AI / Machine Learning / Data Science
+
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-202A35?style=flat-square&logo=tensorflow&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/PyTorch-202A35?style=flat-square&logo=pytorch&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-202A35?style=flat-square&logo=scikitlearn&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/OpenCV-202A35?style=flat-square&logo=opencv&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/Pandas-202A35?style=flat-square&logo=pandas&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/NumPy-202A35?style=flat-square&logo=numpy&logoColor=A9B7C6"/>
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-202A35?style=flat-square&logo=git&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/GitHub-202A35?style=flat-square&logo=github&logoColor=DCEAF5"/>
+  <img src="https://img.shields.io/badge/Docker-202A35?style=flat-square&logo=docker&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/AWS-202A35?style=flat-square&logo=amazonwebservices&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/VS_Code-202A35?style=flat-square&logo=visualstudiocode&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/Visual_Studio-202A35?style=flat-square&logo=visualstudio&logoColor=A9B7C6"/>
+</p>
+
+### Additional Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-202A35?style=flat-square&logo=powerbi&logoColor=6CB6FF"/>
+  <img src="https://img.shields.io/badge/SSMS-202A35?style=flat-square&logo=microsoftsqlserver&logoColor=A9B7C6"/>
+  <img src="https://img.shields.io/badge/Jupyter-202A35?style=flat-square&logo=jupyter&logoColor=6CB6FF"/>
+</p>
+
+---
+
+## 04 / FEATURED PROJECTS
+
+### 01. AgrowAssist — Smart Agricultural Assistance System
 
 `Python` `Flask` `Power BI` `Flutter` `TensorFlow Lite`
 
@@ -91,12 +140,7 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 - Used TensorFlow Lite to optimize models for mobile deployment.
 - Developed a Flutter application supporting real-time data input and offline functionality.
 
-</td>
-<td width="50%" valign="top">
-
-### 🧠 SenseResolver
-
-**Modern Word Sense Disambiguation**
+### 02. SenseResolver — Modern Word Sense Disambiguation
 
 `Python` `BERT` `Flask` `NLTK` `Docker`
 
@@ -105,36 +149,50 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 - Introduced a feedback-enhanced learning mechanism, improving accuracy by 18%.
 - Deployed the application using Flask and Docker.
 
-</td>
-</tr>
-</table>
+---
+
+## 05 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Harshb17&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6CB6FF&icon_color=A9B7C6&text_color=DCEAF5&ring_color=4C9BE8" alt="GitHub Stats"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshb17&layout=compact&hide_border=true&bg_color=0D1117&title_color=6CB6FF&text_color=DCEAF5" alt="Top Languages"/>
+
+<br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Harshb17&hide_border=true&background=0D1117&ring=4C9BE8&fire=6CB6FF&currStreakLabel=6CB6FF&sideLabels=A9B7C6&currStreakNum=DCEAF5&sideNums=DCEAF5&dates=657786" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
-## 04 / CONNECT WITH ME
+## 06 / CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://linkedin.com/in/harsh-bhoi">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-2867B2?style=flat-square&logo=linkedin&logoColor=white"/>
+  <img src="assets/port-linkedin.svg" height="40" alt="LinkedIn"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="mailto:harshbhoi03@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-BB554A?style=flat-square&logo=gmail&logoColor=white"/>
+  <img src="assets/port-email.svg" height="40" alt="Email"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://github.com/Harshb17">
-<img src="https://img.shields.io/badge/GitHub-Follow-657786?style=flat-square&logo=github&logoColor=white"/>
+  <img src="assets/port-github.svg" height="40" alt="GitHub"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-**ENGINEERING · EXPERIMENTATION · INNOVATION**
+<img src="assets/comm-bus.svg" height="26" alt="Communication Bus"/>
 
-*"Turning ideas into intelligent solutions, one commit at a time."*
+<br/><br/>
 
-<br>
+**Turning ideas into intelligent solutions, one commit at a time.**
 
-<sub>Designed with a Titanium & Arctic Blue engineering aesthetic.</sub>
+<br/>
+
+<sub>ENGINEERED WITH CURIOSITY · POWERED BY INNOVATION</sub>
 
 </div>

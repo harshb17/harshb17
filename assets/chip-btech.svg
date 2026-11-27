@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 52" font-family="monospace">
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#DCE3EA"/>
+    <stop offset=".5" stop-color="#A9B7C6"/>
+    <stop offset="1" stop-color="#E7EDF3"/>
+  </linearGradient>
+</defs>
+<rect width="600" height="52" rx="8" fill="url(#metal)" stroke="#657786" stroke-width="1.5"/>
+<rect x="8" y="8" width="36" height="36" rx="6" fill="#202A35"/>
+<g stroke="#4C9BE8" stroke-width="1.6">
+  <path d="M12 22H18 M12 26H18 M12 30H18"/>
+  <path d="M34 22H40 M34 26H40 M34 30H40"/>
+  <path d="M22 12V18 M26 12V18 M30 12V18"/>
+  <path d="M22 34V40 M26 34V40 M30 34V40"/>
+</g>
+<rect x="18" y="18" width="16" height="16" rx="2" fill="none" stroke="#DCEAF5" stroke-width="1.6"/>
+<text x="56" y="33" font-size="24" font-weight="bold" letter-spacing="2" fill="#202A35">B.TECH · COMPUTER ENGINEERING</text>
+<path d="M560 26H574" stroke="#657786" stroke-width="1.5"/>
+<circle cx="582" cy="26" r="7.5" fill="none" stroke="#4C9BE8" stroke-width="1" opacity=".35"/>
+<circle cx="582" cy="26" r="4" fill="#4C9BE8"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 52" font-family="monospace">
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#DCE3EA"/>
+    <stop offset=".5" stop-color="#A9B7C6"/>
+    <stop offset="1" stop-color="#E7EDF3"/>
+  </linearGradient>
+</defs>
+<rect width="436" height="52" rx="8" fill="url(#metal)" stroke="#657786" stroke-width="1.5"/>
+<rect x="8" y="8" width="36" height="36" rx="6" fill="#202A35"/>
+<rect x="14" y="13" width="24" height="7" rx="3" fill="#4C9BE8"/>
+<rect x="14" y="22.5" width="24" height="7" rx="3" fill="#A9B7C6"/>
+<rect x="14" y="32" width="24" height="7" rx="3" fill="#DCEAF5"/>
+<text x="56" y="33" font-size="24" font-weight="bold" letter-spacing="2" fill="#202A35">MINOR · DATA SCIENCE</text>
+<path d="M396 26H410" stroke="#657786" stroke-width="1.5"/>
+<circle cx="418" cy="26" r="7.5" fill="none" stroke="#4C9BE8" stroke-width="1" opacity=".35"/>
+<circle cx="418" cy="26" r="4" fill="#4C9BE8"/>
+</svg>
