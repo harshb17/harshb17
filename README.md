@@ -114,6 +114,14 @@ I enjoy transforming ideas into practical applications, experimenting with intel
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshb17/harshb17/output/core-diagnostics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshb17/harshb17/output/core-diagnostics-light.svg">
+  <img src="https://raw.githubusercontent.com/harshb17/harshb17/output/core-diagnostics-dark.svg" width="95%" alt="Core diagnostics live panel"/>
+</picture>
+
+<br/>
+
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Harshb17&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6CB6FF&icon_color=A9B7C6&text_color=DCEAF5&ring_color=4C9BE8" alt="GitHub Stats"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshb17&layout=compact&hide_border=true&bg_color=0D1117&title_color=6CB6FF&text_color=DCEAF5" alt="Top Languages"/>
